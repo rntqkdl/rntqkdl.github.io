@@ -16,7 +16,9 @@
 
 | 경로 | 내용 |
 | --- | --- |
-| `index.html` | 사이트 전체 (HTML, CSS, JS가 한 파일에 들어 있음) |
+| `index.html` | 홈: 소개, 주요 숫자, 대표 작업 카드, 다른 작업, 연락 |
+| `epitext.html`, `onlibrary.html`, `skala.html`, `smishing.html` | 프로젝트별 상세 페이지 |
+| `about.html` | 소개: 요즘 하는 일, 일하는 방식, 수상과 자격 |
 | `img/` | 프로젝트 화면과 그림 (WebP) |
 | `.nojekyll` | GitHub Pages가 파일을 그대로 내보내도록 하는 설정 |
 
