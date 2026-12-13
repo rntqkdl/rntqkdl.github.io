@@ -16,7 +16,7 @@
 
 | 경로 | 내용 |
 | --- | --- |
-| `index.html` | 한 페이지 포트폴리오: 소개, 01 대표 작업, 02 다른 작업, 03 일하는 방식, 04 기록, 연락 |
+| `index.html` | 한 페이지 포트폴리오: 히어로, 01 소개, 02 대표 작업, 03 다른 작업, 04 일하는 방식, 05 기록, 연락 |
 | `img/` | 프로젝트 화면과 그림 (WebP) |
 | `.nojekyll` | GitHub Pages가 파일을 그대로 내보내도록 하는 설정 |
 
@@ -25,6 +25,7 @@
 ## 사용한 오픈소스
 
 - [Pretendard](https://github.com/orioncactus/pretendard) 글꼴 (SIL Open Font License 1.1)
+- [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) 글꼴 (SIL Open Font License 1.1, Google Fonts)
 - [Hairline](https://github.com/lucasmarkes/hairline) 선 그림 (MIT License, © Lucas Marques)
 
 ## 연락
